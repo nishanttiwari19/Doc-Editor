@@ -1,0 +1,139 @@
+/* ==============================================
+   INFO PAGES STYLES (About, Careers, Privacy, Terms)
+   ============================================== */
+
+.info-page {
+  padding: calc(var(--navbar-height) + var(--space-20)) 0 var(--space-24);
+  background: var(--bg-primary);
+  min-height: 80vh;
+}
+
+.info-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.info-header {
+  margin-bottom: var(--space-16);
+  text-align: center;
+}
+
+.info-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-4);
+  color: var(--text-primary);
+}
+
+.info-subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-tertiary);
+  line-height: 1.6;
+}
+
+.info-content {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-12);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xl);
+}
+
+.info-section {
+  margin-bottom: var(--space-12);
+}
+
+.info-section h3 {
+  font-size: var(--fs-2xl);
+  font-weight: 800;
+  margin-bottom: var(--space-6);
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.info-section p {
+  font-size: var(--fs-base);
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--space-6);
+}
+
+.info-section ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: var(--space-6);
+}
+
+.info-section li {
+  position: relative;
+  padding-left: var(--space-8);
+  margin-bottom: var(--space-4);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.info-section li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Specific for Careers */
+.job-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  margin-bottom: var(--space-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all var(--transition-smooth);
+}
+.job-card:hover {
+  transform: translateX(8px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-lg);
+}
+
+.job-info h4 {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.job-meta {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  display: flex;
+  gap: 16px;
+}
+
+/* Specific for Legal */
+.legal-last-updated {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-2);
+  display: block;
+}
+
+/* Animations */
+.reveal-info {
+  animation: revealUp 0.8s var(--transition-smooth) forwards;
+  opacity: 0;
+}
+
+@keyframes revealUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .info-content { padding: var(--space-8); }
+  .job-card { flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+}

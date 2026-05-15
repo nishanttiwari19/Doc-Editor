@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="DocFlow — A modern, beautiful document editor for teams. Create, collaborate, and publish stunning documents with ease.">
+  <title>DocFlow — Modern Document Editor</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+</head>
+
+<body>
+  <!-- ======================== NAVBAR ======================== -->
+  <nav class="landing-nav" id="landing-nav">
+    <div class="container flex-between">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">📝</span>
+        <span class="logo-text">DocFlow</span>
+      </a>
+      <div class="nav-links hide-mobile" id="mobile-nav">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle btn-icon tooltip" data-tooltip="Toggle theme" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <a href="dashboard.html" class="btn btn-primary">Open Editor</a>
+        <button class="btn-icon mobile-menu-btn" id="mobile-menu-toggle" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero">
+    <div class="hero-bg-effects">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <!-- Premium Generated Background -->
+      <img src="premium_hero_bg_1778868926912.png" alt="Hero Background" class="hero-bg-img" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.15; filter:blur(40px); mix-blend-mode: overlay; pointer-events:none;">
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge animate-in">
+          <span class="badge">✨ Next-Generation Document Editing</span>
+        </div>
+        <h1 class="hero-title animate-in delay-1">
+          Craft documents that <span class="text-gradient">resonate.</span>
+        </h1>
+        <p class="hero-subtitle animate-in delay-2">
+          Experience the world's most intuitive document editor. Merging high-performance engineering with state-of-the-art aesthetics to empower your best writing.
+        </p>
+        <div class="hero-cta animate-in delay-3">
+          <a href="dashboard.html" class="btn btn-primary btn-xl">
+            Start Writing Free
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px;">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+          <a href="#features" class="btn btn-secondary btn-xl">Explore Features</a>
+        </div>
+        <div class="hero-stats animate-in delay-4">
+          <div class="stat"><strong>500K+</strong><span>Creators</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>10M+</strong><span>Documents</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>4.9/5</strong><span>Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual animate-in delay-3">
+        <div class="hero-editor-mockup">
+          <div class="mockup-toolbar">
+            <div class="mockup-dots"><span></span><span></span><span></span></div>
+            <div class="mockup-title">Designing the Future.doc</div>
+            <div class="mockup-actions">
+              <div class="avatar-stack">
+                <div class="avatar avatar-sm">JS</div>
+                <div class="avatar avatar-sm" style="background:var(--success)">MK</div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-format-bar">
+            <span style="font-weight:900; color:var(--text-primary)">B</span>
+            <span style="font-style:italic">I</span>
+            <span style="text-decoration:underline">U</span>
+            <span class="divider-v"></span>
+            <span>Aa</span>
+            <span class="divider-v"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg>
+          </div>
+          <div class="mockup-content">
+            <div class="mockup-h1">The Art of Minimalist Design</div>
+            <div class="mockup-p">Design is not just what it looks like and feels like. Design is how it works. Our goal is to create an experience that disappears, leaving only your thoughts on the page.</div>
+            <div class="mockup-h2">Core Principles</div>
+            <div class="mockup-li">Aesthetics is utility</div>
+            <div class="mockup-li">Clarity over complexity</div>
+            <div class="mockup-li">Performance is a feature</div>
+            <div class="mockup-cursor"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FEATURES ======================== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Features</span>
+        <h2>Everything you need to<br><span class="text-gradient">create beautifully</span></h2>
+        <p>Powerful tools wrapped in a minimal, distraction-free interface.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">✍️</div>
+          <h4>Rich Text Editor</h4>
+          <p>Bold, italic, headings, lists, images, code blocks — everything you need with a beautiful formatting
+            toolbar.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎨</div>
+          <h4>Beautiful Design</h4>
+          <p>Apple-level aesthetics with glassmorphism, smooth animations, and a premium feel in every interaction.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌙</div>
+          <h4>Dark & Light Mode</h4>
+          <p>Seamlessly switch between themes. Your eyes will thank you during those late-night writing sessions.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💾</div>
+          <h4>Auto-Save</h4>
+          <p>Never lose your work. Documents are automatically saved every 2 seconds to your browser storage.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📤</div>
+          <h4>Export to PDF</h4>
+          <p>One-click PDF export with beautiful formatting. Share your documents anywhere, anytime.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">⌨️</div>
+          <h4>Keyboard Shortcuts</h4>
+          <p>Power users love shortcuts. Format, save, and navigate with quick keyboard commands for maximum
+            productivity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Testimonials</span>
+        <h2>Loved by <span class="text-gradient">creators</span></h2>
+        <p>See what our community is saying about DocFlow.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p>"DocFlow replaced Notion and Google Docs for me. The editor is buttery smooth and the design is gorgeous."
+          </p>
+          <div class="testimonial-author">
+            <div class="avatar" style="background:linear-gradient(135deg,#6C5CE7,#A78BFA)">AK</div>
+            <div><strong>Ankit Kumar</strong><span>Product Designer</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p>"The dark mode is perfect. I write all my articles here now. Auto-save gives me peace of mind."</p>
+          <div class="testimonial-author">
+            <div class="avatar" style="background:linear-gradient(135deg,#00B894,#55EFC4)">PS</div>
+            <div><strong>Priya Sharma</strong><span>Content Writer</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Finally, a doc editor that looks as good as the documents I create in it. The export feature is a
+            game-changer."</p>
+          <div class="testimonial-author">
+            <div class="avatar" style="background:linear-gradient(135deg,#E17055,#FDCB6E)">RV</div>
+            <div><strong>Rahul Verma</strong><span>Startup Founder</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== USER REVIEWS ======================== -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Community</span>
+        <h2>Share your <span class="text-gradient">experience</span></h2>
+        <p>We'd love to hear what you think about DocFlow.</p>
+      </div>
+
+      <div class="reviews-layout">
+        <!-- Review Form -->
+        <div class="review-form-card card-glass reveal">
+          <h4>Write a Review</h4>
+          <form id="review-form" action="https://formspree.io/f/mqenogjy" method="POST">
+            <!-- Hidden field for star rating value -->
+            <input type="hidden" name="rating" id="review-rating-value" value="0">
+            <div class="input-group">
+              <label for="review-name">Your Name</label>
+              <input type="text" id="review-name" name="name" class="input-field" placeholder="e.g. John Doe" required>
+            </div>
+            <div class="input-group">
+              <label for="review-role">Role / Title</label>
+              <input type="text" id="review-role" name="role" class="input-field" placeholder="e.g. Product Designer">
+            </div>
+            <div class="input-group">
+              <label>Rating</label>
+              <div class="star-rating" id="star-rating">
+                <button type="button" class="star-btn" data-rating="1" aria-label="1 star">★</button>
+                <button type="button" class="star-btn" data-rating="2" aria-label="2 stars">★</button>
+                <button type="button" class="star-btn" data-rating="3" aria-label="3 stars">★</button>
+                <button type="button" class="star-btn" data-rating="4" aria-label="4 stars">★</button>
+                <button type="button" class="star-btn" data-rating="5" aria-label="5 stars">★</button>
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="review-text">Your Review</label>
+              <textarea id="review-text" name="message" class="input-field review-textarea" rows="4"
+                placeholder="Tell us what you love about DocFlow..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="review-submit-btn" style="width:100%">
+              Submit Review
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- User Reviews List -->
+        <div class="reviews-list" id="reviews-list">
+          <!-- Reviews populated by JS -->
+          <div class="empty-state hidden" id="reviews-empty">
+            <div class="empty-state-icon" style="width:80px;height:80px;font-size:32px;">💬</div>
+            <h3>No reviews yet</h3>
+            <p>Be the first to share your experience!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CTA ======================== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>Ready to start writing?</h2>
+        <p>Join 50,000+ creators who've already made the switch to DocFlow.</p>
+        <a href="dashboard.html" class="btn btn-primary btn-xl">Start Writing — It's Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="landing-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-icon">📝</span>
+            <span class="logo-text">DocFlow</span>
+          </a>
+          <p>The modern document editor built for the way you think.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="#features">Features</a>
+          <a href="developer.html">Developers</a>
+          <a href="careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h5>Resources</h5>
+          <a href="about.html">About</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
+        <div class="footer-col">
+          <h5>Social</h5>
+          <a href="https://github.com/nishanttiwari19">GitHub</a>
+          <a href="https://linkedin.com/in/nishant-tiwari-7855032a6">LinkedIn</a>
+          <a href="https://x.com/NishantTiw12554">Twitter</a>
+          <a href="https://www.instagram.com/_nishanttiwari2004_/">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 DocFlow. Built with passion by Nishant Tiwari.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+
+</html>
